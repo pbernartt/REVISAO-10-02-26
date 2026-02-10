@@ -1,0 +1,14 @@
+C:\Users\452266624\Documents\orientacao objeto\bin\Debug\net8.0\orientacao objeto.exe
+C:\Users\452266624\Documents\orientacao objeto\bin\Debug\net8.0\orientacao objeto.deps.json
+C:\Users\452266624\Documents\orientacao objeto\bin\Debug\net8.0\orientacao objeto.runtimeconfig.json
+C:\Users\452266624\Documents\orientacao objeto\bin\Debug\net8.0\orientacao objeto.dll
+C:\Users\452266624\Documents\orientacao objeto\bin\Debug\net8.0\orientacao objeto.pdb
+C:\Users\452266624\Documents\orientacao objeto\obj\Debug\net8.0\orientacao objeto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\452266624\Documents\orientacao objeto\obj\Debug\net8.0\orientacao objeto.AssemblyInfoInputs.cache
+C:\Users\452266624\Documents\orientacao objeto\obj\Debug\net8.0\orientacao objeto.AssemblyInfo.cs
+C:\Users\452266624\Documents\orientacao objeto\obj\Debug\net8.0\orientacao objeto.csproj.CoreCompileInputs.cache
+C:\Users\452266624\Documents\orientacao objeto\obj\Debug\net8.0\orientacao objeto.dll
+C:\Users\452266624\Documents\orientacao objeto\obj\Debug\net8.0\refint\orientacao objeto.dll
+C:\Users\452266624\Documents\orientacao objeto\obj\Debug\net8.0\orientacao objeto.pdb
+C:\Users\452266624\Documents\orientacao objeto\obj\Debug\net8.0\orientacao objeto.genruntimeconfig.cache
+C:\Users\452266624\Documents\orientacao objeto\obj\Debug\net8.0\ref\orientacao objeto.dll
